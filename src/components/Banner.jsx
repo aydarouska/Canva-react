@@ -1,0 +1,22 @@
+import React from 'react'
+import { Link } from 'react-router-dom'
+
+const banner = () => {
+  return (
+    <div>
+        
+ <section id="hero">
+        <Link to="/about" className="hvr-wobble-to-bottom-right">Mahmoud Habib</Link>
+        <h4 >Trade-In-Offer</h4>
+        <h2>Super Value Deals</h2>
+        <h1>On All Products</h1>
+        <p>Save More With Coupons & Up To 70% Off!</p>
+        <button> Shop Now</button>
+ </section>
+
+
+    </div>
+  )
+}
+
+export default banner
